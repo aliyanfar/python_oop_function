@@ -1,0 +1,20 @@
+class car:
+    wheels = 4
+    engine = "v8"
+    has_steering = True
+    fuel = "patrol"
+
+    def __init__(self, brand, colour, price):
+        self.brand = brand
+        self.colour = colour
+        self.price = price
+          
+
+
+# --- CLASS KE BAHAR (Kohi space nahi deni line ke shuru me) ---
+car1 = car("honda", "white", 50000)
+car2 = car("Civic", "balck", 100000)
+
+print(car2.brand)
+print(car2.colour)
+print(car2.price)
